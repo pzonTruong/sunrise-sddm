@@ -1,0 +1,9 @@
+[SddmGreeterTheme]
+Name=Sunrise
+Description=Coastal sunrise for Qt 6
+Type=sddm-theme
+Version=1.0
+MainScript=Main.qml
+Theme-Id=sunrise
+Theme-API=2.0
+QtVersion=6
