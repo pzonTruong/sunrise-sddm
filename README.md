@@ -1,6 +1,6 @@
 # Sunrise
 
-A minimalist Qt 6 SDDM theme for the Ichika sunrise wallpaper. A translucent navy panel sits on the left, with a 24-hour clock, session selector and compact power controls.
+A minimalist Qt 6 SDDM theme for the Ichika sunrise wallpaper. A translucent navy panel sits on the left, with a pixel-art 24-hour clock, subtle scanlines, session selector and compact power controls.
 
 ![Sunrise login screen](preview.png)
 
@@ -39,3 +39,7 @@ Edit `sunrise/Main.qml` to adjust the panel and wallpaper overlay. The first two
 To regenerate the screenshot with sample data, run `qml Preview.qml` from the repository root with the Qt 6 QML runtime.
 
 The wallpaper and screenshot contain third-party artwork. Check redistribution rights before publishing them.
+
+## Typography
+
+Sunrise loads [VT323](https://github.com/google/fonts/tree/main/ofl/vt323) directly from the theme directory. The bundled font is distributed under the [SIL Open Font License](sunrise/OFL.txt). JetBrainsMono Nerd Font supplies the power icons.
